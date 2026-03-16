@@ -1,0 +1,86 @@
+2026-03-16 19:24:02 [INFO] [DB] Banco inicializado.
+2026-03-16 19:24:03 [ERROR] [Setup] Erro ao carregar status: 401 Client Error: Unauthorized for url: https://sandbox.mercos.com/api/v1/statuspedidocustomizado/
+2026-03-16 19:24:03 [INFO] [Setup] Serviço inicializado.
+2026-03-16 19:24:03 [INFO] === Populando mapa de clientes e produtos do vhsys ===
+2026-03-16 19:24:04 [INFO] ✓ 50 clientes mapeados.
+2026-03-16 19:24:05 [INFO] ✓ 50 produtos mapeados.
+2026-03-16 19:24:05 [INFO] === Mapa populado. Agora execute: python main.py ===
+2026-03-16 19:31:34 [INFO] [DB] Banco inicializado.
+2026-03-16 19:31:35 [ERROR] [Setup] Erro ao carregar status: 401 Client Error: Unauthorized for url: https://sandbox.mercos.com/api/v1/statuspedidocustomizado/
+2026-03-16 19:31:35 [INFO] [Setup] Serviço inicializado.
+2026-03-16 19:31:35 [INFO] === Populando mapa de clientes e produtos do vhsys ===
+2026-03-16 19:31:36 [INFO] ✓ 50 clientes mapeados.
+2026-03-16 19:31:37 [INFO] ✓ 50 produtos mapeados.
+2026-03-16 19:31:37 [INFO] === Mapa populado. Agora execute: python main.py ===
+2026-03-16 19:39:44 [INFO] [DB] Banco inicializado.
+2026-03-16 19:39:44 [WARNING] [Setup] Status 'Internalizado' não encontrado no Mercos. Crie-o em: Pedidos → Configurações → Status de Pedido.
+2026-03-16 19:39:44 [INFO] [Setup] Serviço inicializado.
+2026-03-16 19:39:44 [INFO] === Populando mapa de clientes e produtos do vhsys ===
+2026-03-16 19:39:45 [INFO] ✓ 50 clientes mapeados.
+2026-03-16 19:39:46 [INFO] ✓ 50 produtos mapeados.
+2026-03-16 19:39:46 [INFO] === Mapa populado. Agora execute: python main.py ===
+2026-03-16 19:53:56 [INFO] [DB] Banco inicializado.
+2026-03-16 19:53:58 [WARNING] [Setup] Status 'Internalizado' não encontrado no Mercos. Crie-o em: Pedidos → Configurações → Status de Pedido.
+2026-03-16 19:53:58 [INFO] [Setup] Serviço inicializado.
+2026-03-16 19:53:58 [INFO] === Populando mapa de clientes e produtos do vhsys ===
+2026-03-16 19:53:59 [INFO] ✓ 50 clientes mapeados.
+2026-03-16 19:54:00 [INFO] ✓ 50 produtos mapeados.
+2026-03-16 19:54:00 [INFO] === Mapa populado. Agora execute: python main.py ===
+2026-03-16 19:56:14 [INFO] [DB] Banco inicializado.
+2026-03-16 19:56:15 [WARNING] [Setup] Status 'Internalizado' não encontrado no Mercos. Crie-o em: Pedidos → Configurações → Status de Pedido.
+2026-03-16 19:56:15 [INFO] [Setup] Serviço inicializado.
+2026-03-16 19:56:15 [INFO] === Serviço iniciado. Sincronizando pedidos a cada 5 minuto(s). ===
+2026-03-16 19:56:15 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 19:56:15 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 19:56:16 [INFO] [Mercos] 0 pedidos confirmados encontrados.
+2026-03-16 19:56:16 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
+2026-03-16 20:08:22 [INFO] [DB] Banco inicializado.
+2026-03-16 20:08:22 [INFO] [Setup] Serviço inicializado.
+2026-03-16 20:08:22 [INFO] === Serviço iniciado. Sincronizando pedidos a cada 5 minuto(s). ===
+2026-03-16 20:08:22 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 20:08:22 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 20:08:23 [INFO] [Mercos] 0 pedidos confirmados encontrados.
+2026-03-16 20:08:23 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
+2026-03-16 20:11:29 [INFO] [DB] Banco inicializado.
+2026-03-16 20:11:29 [INFO] [Setup] Serviço inicializado.
+2026-03-16 20:11:29 [INFO] === Serviço iniciado. Sincronizando pedidos a cada 5 minuto(s). ===
+2026-03-16 20:11:29 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 20:11:29 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 20:11:29 [INFO] [Mercos] 0 pedidos confirmados encontrados.
+2026-03-16 20:11:29 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
+2026-03-16 20:12:25 [INFO] [DB] Banco inicializado.
+2026-03-16 20:12:25 [INFO] [Setup] Serviço inicializado.
+2026-03-16 20:12:25 [INFO] === Serviço iniciado. Sincronizando pedidos a cada 5 minuto(s). ===
+2026-03-16 20:12:25 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 20:12:25 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 20:12:25 [INFO] [Mercos] 0 pedidos confirmados encontrados.
+2026-03-16 20:12:25 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
+2026-03-16 20:14:00 [INFO] [DB] Banco inicializado.
+2026-03-16 20:14:00 [INFO] [Setup] Serviço inicializado.
+2026-03-16 20:14:00 [INFO] === Serviço iniciado. Sincronizando pedidos a cada 5 minuto(s). ===
+2026-03-16 20:14:00 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 20:14:00 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 20:14:01 [INFO] [Mercos] 0 pedidos confirmados encontrados.
+2026-03-16 20:14:01 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
+2026-03-16 20:19:34 [INFO] [DB] Banco inicializado.
+2026-03-16 20:19:34 [INFO] [Setup] Serviço inicializado.
+2026-03-16 20:19:34 [INFO] === Serviço iniciado. Sincronizando pedidos a cada 5 minuto(s). ===
+2026-03-16 20:19:34 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 20:19:34 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 20:19:35 [INFO] [Mercos] 0 pedidos confirmados encontrados.
+2026-03-16 20:19:35 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
+2026-03-16 20:21:51 [INFO] [DB] Banco inicializado.
+2026-03-16 20:21:51 [INFO] [Setup] Serviço inicializado.
+2026-03-16 20:21:51 [INFO] === Serviço iniciado. Sincronizando pedidos a cada 5 minuto(s). ===
+2026-03-16 20:21:51 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 20:21:51 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 20:21:52 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
+2026-03-16 20:26:52 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 20:26:52 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 20:26:53 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
+2026-03-16 20:28:49 [INFO] [DB] Banco inicializado.
+2026-03-16 20:28:49 [INFO] [Setup] Serviço inicializado.
+2026-03-16 20:28:49 [INFO] === Serviço iniciado. Sincronizando pedidos a cada 5 minuto(s). ===
+2026-03-16 20:28:49 [INFO] [Sync] Iniciando ciclo de sincronização de pedidos...
+2026-03-16 20:28:49 [INFO] [Sync] Primeira execução — buscando todos os pedidos confirmados.
+2026-03-16 20:28:51 [INFO] [Sync] Nenhum pedido novo. Aguardando próximo ciclo.
